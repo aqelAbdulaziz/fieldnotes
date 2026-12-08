@@ -2,6 +2,10 @@
 
 A responsive notes manager built for the SuDu AI full-stack internship pre-task. Notes have a title and content. The interface supports creating, browsing, searching, editing, and deleting notes, with a confirmation dialog before deletion.
 
+**Live demo** · https://fieldnotes-aqel.onrender.com/
+
+The free demo may take a moment to wake up. Its SQLite storage is temporary across host restarts and redeploys.
+
 ## Run it locally
 
 Install Node.js 24 and run:
@@ -29,7 +33,7 @@ The Express server serves both the API and the Vue production build, so deployme
 
 Configure a Node.js 24 web service with build command `npm ci && npm run build` and start command `npm start`. The server uses the host's `PORT`. Attach persistent storage and set `DATABASE_PATH` to a file on that mount so notes survive redeployment. Without a persistent mount, the host may discard notes on restart or redeploy. The app is a shared demo without user accounts. Use sample text only.
 
-Add the live deployment URL here before submitting the pre-task.
+The live demo was checked in a browser for create, persistence across a page reload, edit, and confirmed deletion.
 
 ## Development Process
 
